@@ -1,0 +1,35 @@
+Copyright (c) 2026 Sophisticated Software and Hardware Systems LTDA
+All rights reserved, except where otherwise indicated.
+
+This repository is public so that the website https://sophisticatedsys.com can
+be served from it. Making it public does not grant a license to its content.
+
+1. Reserved rights
+
+Except as stated in sections 2 and 3, no one may copy, modify, distribute,
+publish, sublicense, sell or otherwise use any part of this repository,
+including its text, source code, design, logos and other images, without prior
+written permission from the copyright holder.
+
+2. Where otherwise indicated
+
+When a file, or a part of a file, carries its own license or copyright notice,
+that notice governs that material. Currently:
+
+- .claude/skills/cognitive-ergonomics/SKILL.md: the parts adapted from stop-slop
+  (https://github.com/hardikpandya/stop-slop), Copyright (c) 2025 Hardik
+  Pandya, are under the MIT License. The "Créditos" section of that file
+  identifies those parts and reproduces the license in full.
+
+- assets/fonts/: the Inter and Outfit fonts are under the SIL Open Font License
+  1.1, reproduced in assets/fonts/OFL-Inter.txt and assets/fonts/OFL-Outfit.txt.
+
+3. Rights that do not depend on this license
+
+Nothing here limits rights granted by applicable law, or the rights to view and
+fork this repository that the GitHub Terms of Service grant to GitHub users.
+
+4. Trademarks
+
+Third-party product and company names belong to their respective owners. They
+are mentioned for identification only and do not imply any endorsement.
